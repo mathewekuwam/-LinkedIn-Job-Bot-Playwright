@@ -34,3 +34,49 @@ When something can’t be auto‑answered, the script logs it and moves on—no 
 - Chrome with remote debugging enabled:  
   ```bash
   "C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222
+
+
+## 🚀 Instructions
+- **Clone the repository**
+
+```bash
+git clone https://github.com/mathewekuwam/-LinkedIn-Job-Bot-Playwright.git
+cd LinkedIn-Job-Bot-Playwright
+
+```
+
+- **Install dependencies**
+
+```bas
+npm install
+
+
+```
+
+- **Start Chrome with debugging enabled**
+
+"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe" --remote-debugging-port=9222
+
+
+## Log into LinkedIn manually in that Chrome window.
+
+- **Run the script**
+
+```bash
+node send_application5.js
+
+```
+Watch it work
+
+
+The bot will navigate to LinkedIn Jobs, filter for Easy Apply, and begin submitting applications.
+
+If a question can’t be answered automatically, it will log the issue and skip gracefully.
+
+## ⚠️ Notes
+- **This script is for personal use only. Respect LinkedIn’s terms of service.**
+
+- **Automation can’t replace human judgment — review applications before submitting.**
+
+- **Edge cases may require manual intervention.**
+
