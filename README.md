@@ -24,6 +24,12 @@ When something can’t be auto‑answered, the script logs it and moves on—no 
 ## 🛠 Requirements
 
 - **Node.js** (v16+ recommended)  
+- **Playwright** (`npm install playwright`) 
+- **Playwright** (`npx playwright install `) 
+- **Natural (NLP library)** (`npm install natural`) 
+- **Playwright** (`npm install playwright`) 
+- **Playwright** (`npm install playwright`) 
+- **Playwright** (`npm install playwright`) 
 - **Playwright** (`npm install playwright`)  
 - Chrome with remote debugging enabled:  
   ```bash
